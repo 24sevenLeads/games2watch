@@ -1,47 +1,5 @@
 [
   {
-    "sk": "2026-11-30 19:30",
-    "day": "Ma 30 nov",
-    "date": "2026-11-30",
-    "time": "19:30",
-    "comp": "Serie A",
-    "leagueKey": "sa",
-    "flag": "🇮🇹",
-    "home": "U.S. Lecce",
-    "away": "Atalanta",
-    "rH": 15,
-    "rA": 12,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Ziggo Sport",
-      "cls": "ziggo",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-11-30 21:45",
-    "day": "Ma 30 nov",
-    "date": "2026-11-30",
-    "time": "21:45",
-    "comp": "Serie A",
-    "leagueKey": "sa",
-    "flag": "🇮🇹",
-    "home": "Cagliari",
-    "away": "AC Milan",
-    "rH": 11,
-    "rA": 5,
-    "stakeH": "mid",
-    "stakeA": "cl-pre",
-    "tv": {
-      "label": "Ziggo Sport 3",
-      "cls": "ziggo",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
     "sk": "2026-12-01 19:00",
     "day": "Di 1 dec",
     "date": "2026-12-01",
@@ -259,27 +217,6 @@
     "comp": "Premier League",
     "leagueKey": "pl",
     "flag": "ENG",
-    "home": "Hull City",
-    "away": "Nottingham Forest",
-    "rH": 9,
-    "rA": 14,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Viaplay",
-      "cls": "viaplay",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-02 21:30",
-    "day": "Wo 2 dec",
-    "date": "2026-12-02",
-    "time": "21:30",
-    "comp": "Premier League",
-    "leagueKey": "pl",
-    "flag": "ENG",
     "home": "Chelsea",
     "away": "Crystal Palace",
     "rH": 11,
@@ -310,6 +247,27 @@
     "tv": {
       "label": "Prime Video",
       "cls": "prime",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-02 21:30",
+    "day": "Wo 2 dec",
+    "date": "2026-12-02",
+    "time": "21:30",
+    "comp": "Premier League",
+    "leagueKey": "pl",
+    "flag": "ENG",
+    "home": "Hull City",
+    "away": "Nottingham Forest",
+    "rH": 9,
+    "rA": 14,
+    "stakeH": "mid",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Viaplay",
+      "cls": "viaplay",
       "free": false
     },
     "legScore": null
