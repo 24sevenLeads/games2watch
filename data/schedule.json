@@ -1,89 +1,5 @@
 [
   {
-    "sk": "2026-12-07 19:30",
-    "day": "Ma 7 dec",
-    "date": "2026-12-07",
-    "time": "19:30",
-    "comp": "Serie A",
-    "leagueKey": "sa",
-    "flag": "🇮🇹",
-    "home": "Venezia",
-    "away": "Sassuolo ",
-    "rH": null,
-    "rA": null,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Ziggo Sport",
-      "cls": "ziggo",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-07 21:00",
-    "day": "Ma 7 dec",
-    "date": "2026-12-07",
-    "time": "21:00",
-    "comp": "Keuken Kampioen Divisie",
-    "leagueKey": "kkd",
-    "flag": "🇳🇱",
-    "home": "FC Dordrecht",
-    "away": "Vitesse",
-    "rH": 19,
-    "rA": 18,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "ESPN",
-      "cls": "espn",
-      "free": true
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-07 21:00",
-    "day": "Ma 7 dec",
-    "date": "2026-12-07",
-    "time": "21:00",
-    "comp": "Keuken Kampioen Divisie",
-    "leagueKey": "kkd",
-    "flag": "🇳🇱",
-    "home": "Jong Utrecht",
-    "away": "Almere City FC",
-    "rH": 20,
-    "rA": 4,
-    "stakeH": "mid",
-    "stakeA": "cl-pre",
-    "tv": {
-      "label": "ESPN 2",
-      "cls": "espn",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-07 21:00",
-    "day": "Ma 7 dec",
-    "date": "2026-12-07",
-    "time": "21:00",
-    "comp": "Keuken Kampioen Divisie",
-    "leagueKey": "kkd",
-    "flag": "🇳🇱",
-    "home": "Jong AZ",
-    "away": "TOP Oss",
-    "rH": null,
-    "rA": 12,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "ESPN 4",
-      "cls": "espn",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
     "sk": "2026-12-08 19:45",
     "day": "Di 8 dec",
     "date": "2026-12-08",
@@ -133,77 +49,14 @@
     "comp": "Champions League",
     "leagueKey": "cl",
     "flag": "🏆",
-    "home": "Roma",
-    "away": "Sporting Clube de Portugal",
+    "home": "Bayern München",
+    "away": "SK Slavia Prague",
     "rH": null,
     "rA": null,
     "stakeH": "mid",
     "stakeA": "mid",
     "tv": {
-      "label": "Ziggo Sport 6",
-      "cls": "ziggo",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-08 22:00",
-    "day": "Di 8 dec",
-    "date": "2026-12-08",
-    "time": "22:00",
-    "comp": "Championship",
-    "leagueKey": "champ",
-    "flag": "ENG",
-    "home": "Middlesbrough",
-    "away": "West Ham United",
-    "rH": 4,
-    "rA": 9,
-    "stakeH": "cl-pre",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Viaplay",
-      "cls": "viaplay",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-08 22:00",
-    "day": "Di 8 dec",
-    "date": "2026-12-08",
-    "time": "22:00",
-    "comp": "Champions League",
-    "leagueKey": "cl",
-    "flag": "🏆",
-    "home": "FC Barcelona",
-    "away": "Manchester City",
-    "rH": null,
-    "rA": null,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Ziggo Sport",
-      "cls": "ziggo",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-08 22:00",
-    "day": "Di 8 dec",
-    "date": "2026-12-08",
-    "time": "22:00",
-    "comp": "Champions League",
-    "leagueKey": "cl",
-    "flag": "🏆",
-    "home": "Manchester United",
-    "away": "RB Leipzig",
-    "rH": null,
-    "rA": null,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Ziggo Sport 5",
+      "label": "Ziggo Sport 3",
       "cls": "ziggo",
       "free": false
     },
@@ -238,15 +91,78 @@
     "comp": "Champions League",
     "leagueKey": "cl",
     "flag": "🏆",
-    "home": "Bayern München",
-    "away": "SK Slavia Prague",
+    "home": "Roma",
+    "away": "Sporting Clube de Portugal",
     "rH": null,
     "rA": null,
     "stakeH": "mid",
     "stakeA": "mid",
     "tv": {
-      "label": "Ziggo Sport 3",
+      "label": "Ziggo Sport 6",
       "cls": "ziggo",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-08 22:00",
+    "day": "Di 8 dec",
+    "date": "2026-12-08",
+    "time": "22:00",
+    "comp": "Champions League",
+    "leagueKey": "cl",
+    "flag": "🏆",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "rH": null,
+    "rA": null,
+    "stakeH": "mid",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Ziggo Sport 5",
+      "cls": "ziggo",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-08 22:00",
+    "day": "Di 8 dec",
+    "date": "2026-12-08",
+    "time": "22:00",
+    "comp": "Champions League",
+    "leagueKey": "cl",
+    "flag": "🏆",
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "rH": null,
+    "rA": null,
+    "stakeH": "mid",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Ziggo Sport",
+      "cls": "ziggo",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-08 22:00",
+    "day": "Di 8 dec",
+    "date": "2026-12-08",
+    "time": "22:00",
+    "comp": "Championship",
+    "leagueKey": "champ",
+    "flag": "ENG",
+    "home": "Middlesbrough",
+    "away": "West Ham United",
+    "rH": 4,
+    "rA": 9,
+    "stakeH": "cl-pre",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Viaplay",
+      "cls": "viaplay",
       "free": false
     },
     "legScore": null
@@ -301,14 +217,14 @@
     "comp": "Champions League",
     "leagueKey": "cl",
     "flag": "🏆",
-    "home": "Arsenal",
-    "away": "Real Madrid C.F.",
+    "home": "Liverpool",
+    "away": "F.C. Porto",
     "rH": null,
     "rA": null,
     "stakeH": "mid",
     "stakeA": "mid",
     "tv": {
-      "label": "Ziggo Sport 2",
+      "label": "Ziggo Sport 3",
       "cls": "ziggo",
       "free": false
     },
@@ -364,27 +280,6 @@
     "comp": "Champions League",
     "leagueKey": "cl",
     "flag": "🏆",
-    "home": "Liverpool",
-    "away": "F.C. Porto",
-    "rH": null,
-    "rA": null,
-    "stakeH": "mid",
-    "stakeA": "mid",
-    "tv": {
-      "label": "Ziggo Sport 3",
-      "cls": "ziggo",
-      "free": false
-    },
-    "legScore": null
-  },
-  {
-    "sk": "2026-12-09 22:00",
-    "day": "Wo 9 dec",
-    "date": "2026-12-09",
-    "time": "22:00",
-    "comp": "Champions League",
-    "leagueKey": "cl",
-    "flag": "🏆",
     "home": "PSV",
     "away": "Atlético Madrid",
     "rH": null,
@@ -414,6 +309,27 @@
     "stakeA": "mid",
     "tv": {
       "label": "Ziggo Sport 6",
+      "cls": "ziggo",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-09 22:00",
+    "day": "Wo 9 dec",
+    "date": "2026-12-09",
+    "time": "22:00",
+    "comp": "Champions League",
+    "leagueKey": "cl",
+    "flag": "🏆",
+    "home": "Arsenal",
+    "away": "Real Madrid C.F.",
+    "rH": null,
+    "rA": null,
+    "stakeH": "mid",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Ziggo Sport 2",
       "cls": "ziggo",
       "free": false
     },
@@ -644,7 +560,7 @@
     "stakeH": "mid",
     "stakeA": "mid",
     "tv": {
-      "label": "Ziggo Sport 2",
+      "label": "Ziggo Sport 3",
       "cls": "ziggo",
       "free": false
     },
