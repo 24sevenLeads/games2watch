@@ -193,5 +193,24 @@
     "FC Dordrecht": 19,
     "Jong FC Utrecht": 20
   },
-  "bl2": {}
+  "bl2": {
+    "S04": 1,
+    "SV Elversberg": 2,
+    "SC Paderborn 07": 3,
+    "Hannover 96": 4,
+    "SV Darmstadt 98": 5,
+    "1. FC Kaiserslautern": 6,
+    "Hertha BSC": 7,
+    "1. FC Nürnberg": 8,
+    "VfL Bochum": 9,
+    "Karlsruher SC": 10,
+    "SG Dynamo Dresden": 11,
+    "Holstein Kiel": 12,
+    "DSC Arminia Bielefeld": 13,
+    "1. FC Magdeburg": 14,
+    "Eintracht Braunschweig": 15,
+    "SpVgg Greuther Fürth": 16,
+    "Fortuna Düsseldorf": 17,
+    "SC Preußen Münster": 18
+  }
 }
