@@ -250,5 +250,68 @@
       "free": false
     },
     "legScore": null
+  },
+  {
+    "sk": "2026-12-29 20:00",
+    "day": "Di 29 dec",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "comp": "Championship",
+    "leagueKey": "champ",
+    "flag": "ENG",
+    "home": "Wrexham",
+    "away": "Blackburn Rovers",
+    "rH": 12,
+    "rA": 15,
+    "stakeH": "mid",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Viaplay",
+      "cls": "viaplay",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-29 21:45",
+    "day": "Di 29 dec",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "comp": "Championship",
+    "leagueKey": "champ",
+    "flag": "ENG",
+    "home": "Middlesbrough",
+    "away": "Bolton Wanderers",
+    "rH": 1,
+    "rA": null,
+    "stakeH": "champ",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Viaplay",
+      "cls": "viaplay",
+      "free": false
+    },
+    "legScore": null
+  },
+  {
+    "sk": "2026-12-29 22:15",
+    "day": "Di 29 dec",
+    "date": "2026-12-29",
+    "time": "22:15",
+    "comp": "Championship",
+    "leagueKey": "champ",
+    "flag": "ENG",
+    "home": "Southampton",
+    "away": "West Ham United",
+    "rH": 6,
+    "rA": 8,
+    "stakeH": "cl-pre",
+    "stakeA": "mid",
+    "tv": {
+      "label": "Viaplay",
+      "cls": "viaplay",
+      "free": false
+    },
+    "legScore": null
   }
 ]
